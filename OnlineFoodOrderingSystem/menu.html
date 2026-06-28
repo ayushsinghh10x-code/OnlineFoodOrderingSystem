@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | FoodieHub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🍔 FoodieHub</a>
+
+        <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="restaurants.html">Restaurants</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="cart.html">
+                        Cart 🛒 <span class="badge bg-warning text-dark">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Heading -->
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Pizza Paradise Menu</h2>
+
+    <div class="row">
+
+        <!-- Food Item 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                     class="card-img-top"
+                     alt="Margherita Pizza">
+
+                <div class="card-body">
+                    <h5>Margherita Pizza</h5>
+
+                    <p>Fresh mozzarella, tomato & basil.</p>
+
+                    <h4 class="text-danger">₹299</h4>
+
+                    <button
+                    class="btn btn-success w-100"
+                    onclick="addToCart('Margherita Pizza',299)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600"
+                     class="card-img-top"
+                     alt="Veg Burger">
+
+                <div class="card-body">
+                    <h5>Veg Burger</h5>
+
+                    <p>Loaded burger with cheese & veggies.</p>
+
+                    <h4 class="text-danger">₹199</h4>
+
+                    <button 
+                    class="btn btn-success w-100"
+                    onclick="addToCart('Veg Burger',199)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                     class="card-img-top"
+                     alt="Pasta">
+
+                <div class="card-body">
+                    <h5>White Sauce Pasta</h5>
+
+                    <p>Creamy pasta with herbs and vegetables.</p>
+
+                    <h4 class="text-danger">₹249</h4>
+
+                    <button
+                    class="btn btn-success w-100"
+                    onclick="addToCart('White Sauce Pasta',249)">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    © 2026 FoodieHub
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

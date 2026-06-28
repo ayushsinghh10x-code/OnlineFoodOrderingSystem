@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | FoodieHub</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">🍔 FoodieHub</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="restaurants.html">Restaurants</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="cart.html">Cart</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Heading -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">Choose Your Favorite Restaurant</h2>
+
+<!-- Search -->
+
+<input
+type="text"
+id="search"
+class="form-control mb-4"
+placeholder="Search Restaurants..."
+onkeyup="searchRestaurant()">
+
+<div class="row">
+
+<!-- Restaurant 1 -->
+
+<div class="col-md-4 mb-4 restaurant-card">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+class="card-img-top">
+
+<div class="card-body">
+
+<h4>Pizza Paradise</h4>
+
+<p>⭐ 4.8</p>
+
+<p>Italian • Pizza • Pasta</p>
+
+<p>Delivery: 30 mins</p>
+
+<a href="menu.html" class="btn btn-danger w-100">
+View Menu
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Restaurant 2 -->
+
+<div class="col-md-4 mb-4 restaurant-card">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+class="card-img-top">
+
+<div class="card-body">
+
+<h4>Burger House</h4>
+
+<p>⭐ 4.7</p>
+
+<p>Burgers • Fries</p>
+
+<p>Delivery: 25 mins</p>
+
+<a href="menu.html" class="btn btn-danger w-100">
+View Menu
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Restaurant 3 -->
+
+<div class="col-md-4 mb-4 restaurant-card">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600"
+class="card-img-top">
+
+<div class="card-body">
+
+<h4>Indian Spice</h4>
+
+<p>⭐ 4.9</p>
+
+<p>North Indian</p>
+
+<p>Delivery: 35 mins</p>
+
+<a href="menu.html" class="btn btn-danger w-100">
+View Menu
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+© 2026 FoodieHub
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+</html>
